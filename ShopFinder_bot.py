@@ -13,7 +13,7 @@ from aiogram.client.session.aiohttp import AiohttpSession
 
 
 
-bot = Bot(token="8267077395:AAHTfbLLA0uonZWPvJ1nIcRHsKiEkqIsg0Q")
+bot = Bot(token="")
 dp = Dispatcher()
 all_media_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'all_media')
 shops = []
